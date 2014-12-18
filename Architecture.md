@@ -1,4 +1,4 @@
-#Particles:
+#Particles
 
 ##Data Particles
 raw data streams
