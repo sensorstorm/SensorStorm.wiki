@@ -2,7 +2,7 @@ Welcome to the SensorStorm wiki!
 # Sensor Storm platform
 
 ## Introduction
-SensorStorm aims to create a library on top of Twitter Storm infrastructure for facilitating the process of topologies creating and management. 
+SensorStorm aims to create a library on top of Twitter Storm infrastructure for facilitating the process of creating the topologies and their management. 
 
 ### About TNO Storm Community
 TNO is a Dutch institution that connects people and knowledge...
