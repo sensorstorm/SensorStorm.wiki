@@ -6,7 +6,7 @@ raw data streams
 ##Meta Particles
 broadcast of particles of this type
 
-grouper
+###Grouper for MetaParticles
 
 ##Sync buffer
 - apply ordering
