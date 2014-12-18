@@ -1,5 +1,5 @@
 Welcome to the SensorStorm wiki!
-# Sensor Storm platform
+# SensorStorm library for Twitter Storm platform
 
 ## Introduction
 SensorStorm aims to create a library on top of Twitter Storm infrastructure for facilitating the process of creating the topologies and their management. 
