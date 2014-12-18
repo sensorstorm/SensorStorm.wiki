@@ -1,4 +1,4 @@
-- [[Why SensorStorm?|WhySensorStorm]]
+- [[Why SensorStorm?|Home]]
 - [[Getting started|GettingStarted]]
 - [[Release notes|ReleaseNotes]]
 - User guide
