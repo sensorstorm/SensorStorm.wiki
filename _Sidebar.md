@@ -9,5 +9,4 @@
   - [[MetaParticles: Timers and shutdown|MetaParticles]]
   - [[Serializers]]
   - [[External configuration|Configuration]]
-  - [[Tutorial|Tutorial]]
 - [[FAQ]]
