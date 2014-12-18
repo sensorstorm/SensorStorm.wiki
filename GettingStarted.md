@@ -1,1 +1,1 @@
-This chapter will give a short introduction to creating the new topologies for Storm from scratch and their further management.
+This chapter provides a short introduction to creating the new topologies for Twitter Storm network from scratch and their further management.
