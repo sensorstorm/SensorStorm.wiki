@@ -1,0 +1,3 @@
+1. How to install Twitter Storm platform and the SensorStorm library on top of it?
+
+Answer: check documentation section Getting started.
