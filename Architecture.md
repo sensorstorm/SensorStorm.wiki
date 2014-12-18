@@ -1,10 +1,14 @@
 #Particles:
 
 ##Data Particles
+raw data streams
 
 ##Meta Particles
+broadcast of particles of this type
 
-Sync buffer:
+grouper
+
+##Sync buffer
 - apply ordering
 -use time window (now const)
 -duplicate Metaparticles filter
