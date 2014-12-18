@@ -8,5 +8,5 @@
   - [[Batchers]]
   - [[MetaParticles: Timers and shutdown|MetaParticles]]
   - [[Serializers]]
-  - [External configuration|Configuration]]
+  - [[External configuration|Configuration]]
 - [[FAQ]]
