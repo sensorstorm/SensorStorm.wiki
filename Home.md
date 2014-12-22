@@ -18,6 +18,9 @@ Sensor data becomes plays bigger and bigger role in everyday life...
 
 Real-time analysis of what's happening with the sensor data at this precise moment of time is sometimes very crucial...
 
+##Getting started
+The best option for getting started is to follow the [Getting started](https://github.com/sensorstorm/SensorStorm/wiki/Getting_Started) page.
+
 ##License
 Licensed to the Apache Software Foundation (ASF) under one or more contributor license agreements. See the NOTICE file distributed with this work for additional information regarding copyright ownership. The ASF licenses this file to you under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at
 
