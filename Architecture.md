@@ -25,7 +25,7 @@ If the functionality of Grouper is used, the Grouper checks whether the incoming
 ##Meta Particles
 Meta Particles do not carry measurements, i.e., data items. They are special Particles that are injected into the Apache Storm data stream(s) in order to trigger a specific behavior to that certain stream(s), for example, to adjust time for the replay functionality for the dataset from the past or to slow down the data processing. 
 
-Assuming that there could be more than one bolt instance for every type of bolt, the Meta Particles are always **broadcast **to every bolt instance in a way through the whole topology to guarantee that every bolt is aware of this exact Meta Particle.
+Assuming that there could be more than one bolt instance for every type of bolt, the Meta Particles are always *broadcast* to every bolt instance in a way through the whole topology to guarantee that every bolt is aware of this exact Meta Particle.
 
 
 ###Grouper for MetaParticles
