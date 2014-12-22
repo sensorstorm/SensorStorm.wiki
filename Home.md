@@ -7,7 +7,7 @@ SensorStorm aims to create a library on top of Apache Storm infrastructure for f
 The general Apache Storm topologies are made up out of spouts (responsible for acquiring data and pushing it into  the topology) and bolts (responsible for processing of data). Every data item being processed within Storm topology is called tuple. Developers can choose in advance how many instances of each spout and bolt type should be deployed within the Storm cluster to achieve the goal. It makes the platform highly horizontally scalable.
 
 The library SensorStorm enables users with easier processing of sensor data, and in general, even any time series data, by allowing to process tuples having timestamps (data item, aka sensor measurement as for this library).
-While using this library, user can easily replay dataset from the past, for example, for the simulation purposes, and/or speed up (or delay) the simulations. The primitives allow user to set the timer in order to decide time properties for dataset in question. More details one can see at [Architecture](https://github.com/sensorstorm/SensorStorm/wiki/Architecture) page.
+While using this library, user can easily replay dataset from the past, for example, for the simulation purposes, and/or speed up (or delay) the simulations. The primitives from library allow user to set the timer in order to decide time properties for dataset in question before starting the topology. More details about how does it work one can see at [Architecture](https://github.com/sensorstorm/SensorStorm/wiki/Architecture) page.
 
 ### About TNO Storm Community
 TNO is a Dutch institution that connects people and knowledge...
