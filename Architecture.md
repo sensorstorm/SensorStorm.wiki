@@ -31,7 +31,9 @@ Assuming that there could be more than one bolt instance for every type of bolt,
 ![Figure 3. Parallelism of Particles processing](Parallel_particles_processing.png)
 Figure 3. Parallelism of Particles processing: Metaparticles are always broadcast to every type of bolt and to every instance of bolt.
 
-Every spout which has received the Metaparticle, broadcasts it to every known bolt instance. Every bolt that receives the Metaparticle, propagates it by broadcast to all bolt instances at the next step. The process repeats itself until the Metaparticle reaches the end of topology (Fig.3). 
+Every spout which has received the Metaparticle, broadcasts it to every known bolt instance. Every bolt that receives the Metaparticle, propagates it by broadcast to all bolt instances at the next step. The process repeats itself until the Metaparticle reaches the end of topology (Fig.3).
+
+More details about the currently available Metaparticles could be found at  
 
 ##Synchronization buffer
 In a case of receiving many data streams from multiple spouts/bolts at the same time by one bolt instance, some issues may arise that should be dealt with before the streams follow the bolt processing logic.
@@ -41,11 +43,12 @@ The issues are:
 
 To deal with these issues the new system component is introduced: synchronization buffer. 
 
-It is put before the certain grouper bolt, and it is responsible:
+It should be put before every bolt (there is only one case when it is not needed: when there is connection one-to-one between two bolts/bolt instances), and it is responsible:
 - for applying time ordering for multiple data streams, i.e., provide time synchronization functionality;
 - for filtering out the duplicates of the same Metaparticle, so, that only one Metaparticle is arrived to bolt instance.
 
+Synchronization buffer uses the time window for the time synchronization for multiple data streams. The Particles are ordered by timestamp value within the time window. When the first tuple outside of the current time window comes, the first tuple within the buffer is submitted to the bolt. If there are Particles which should be the part of specific time window, but the window is already closed and time moved ahead, the Particle is rejected and it is not processed any more.
 
--use time window (now const)
+When the specific Metaparticle comes, and in synchronization buffer there is already the same Metaparticle, the arriving Metaparticle is rejected and is thrown away for avoiding the processing of Metaparticle duplicates.
 
-if too late: rejected
+If the persistent guaranteed ordering is needed, instead the use of library [Storm-Trident](http://storm.apache.org/documentation/Trident-API-Overview.html) is recommended.
