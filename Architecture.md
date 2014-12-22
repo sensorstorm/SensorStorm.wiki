@@ -2,7 +2,8 @@
 
 Apache Storm works with tuples every one of which is a data item to be processed. The tuples coming from Storm Spout follow the materialized topology of user by being processed bolt by bolt in their turn (see Figure 1).
 
-![[Figure 1. Basic Apache Storm user topology]](Storm_architecture.png)
+![Figure 1. Basic Apache Storm user topology](Storm_architecture.png)
+Figure 1.Basic Apache Storm user topology
 
 The Particles (that is how we name our primitives) represent a special type of tuple. 
 The features of Particle are:
@@ -12,7 +13,9 @@ The features of Particle are:
 The Particles are matched to Apache Storm tuples automatically, therefore, there is no any break of compatibility with the basic Storm functionality.
 
 We distinguish 2(two) different types of Particles: Data Particle and Meta Particle (see Figure 2). They both are processed by Storm cluster, but in a different way.
+
 ![Figure 2. Data and Meta Particles](Meta_data_particles.png)
+Figure 2. Data and Meta Particles
 
 ##Data Particles
 Data Particles are the tuples having data. One can see them as typical Apache Storm data streams with the addition of timestamp to every item. They are processed within Storm cluster, following the topology that user started to deal with these data streams. 
