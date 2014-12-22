@@ -23,7 +23,10 @@ Data Particles are the tuples having data. One can see them as typical Apache St
 If the functionality of Grouper is used, the Grouper checks whether the incoming Particle is a Data or Meta Particle. If it happens to be Data Particle, the Grouper just groups the Data Particles in the same way as a basic Storm Grouper does and sends it to the next bolt(s) within the topology.
 
 ##Meta Particles
-broadcast of particles of this type
+Meta Particles do not carry measurements, i.e., data items. They are special Particles that are injected into the Apache Storm data stream(s) in order to trigger a specific behavior to that certain stream(s), for example, to adjust time for the replay functionality for the dataset from the past or to slow down the data processing. 
+
+Assuming that there could be more than one bolt instance for every type of bolt, the Meta Particles are always **broadcast **to every bolt instance in a way through the whole topology to guarantee that every bolt is aware of this exact Meta Particle.
+
 
 ###Grouper for MetaParticles
 
