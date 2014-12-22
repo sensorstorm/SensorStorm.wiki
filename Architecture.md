@@ -30,6 +30,8 @@ Assuming that there could be more than one bolt instance for every type of bolt,
 
 ###Grouper for MetaParticles
 
+![Figure 3. Parallelism of Particles processing](Parallel_particles_processing.png)
+Figure 3. Parallelism of Particles processing
 ##Sync buffer
 - apply ordering
 -use time window (now const)
