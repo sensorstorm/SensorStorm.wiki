@@ -43,7 +43,7 @@ To deal with these issues the new system component is introduced: synchronizatio
 
 It is put before the certain grouper bolt, and it is responsible:
 - for applying time ordering for multiple data streams, i.e., provide time synchronization functionality;
-- for filter out the duplicates of the same Metaparticle, so, that only one Metaparticle is arrived to bolt instance.
+- for filtering out the duplicates of the same Metaparticle, so, that only one Metaparticle is arrived to bolt instance.
 
 
 -use time window (now const)
