@@ -12,8 +12,8 @@ We distinguish 2(two) different types of Particles: Data Particle and Meta Parti
 ![Figure 1. Data and Meta Particles](Meta_data_particles.png)
 
 ##Data Particles
-Data Particles are the tuples which have data inside. One can see them as typical Apache Storm data streams with the addition of timestamp to every item. They are processed within Storm cluster, following the topology that user started to deal with these data streams. 
-If the functionality of Grouper is used, the Grouper checks whether the incoming Particle is a Data or Meta Particle. If it happens to be Data Particle, the Grouper just groups the Data Particles in the same way as basic Storm does and sends it to the next bolt(s) within the topology.
+Data Particles are the tuples having data. One can see them as typical Apache Storm data streams with the addition of timestamp to every item. They are processed within Storm cluster, following the topology that user started to deal with these data streams. 
+If the functionality of Grouper is used, the Grouper checks whether the incoming Particle is a Data or Meta Particle. If it happens to be Data Particle, the Grouper just groups the Data Particles in the same way as a basic Storm Grouper does and sends it to the next bolt(s) within the topology.
 
 ##Meta Particles
 broadcast of particles of this type
