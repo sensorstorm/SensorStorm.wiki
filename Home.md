@@ -1,4 +1,4 @@
-Welcome to the SensorStorm wiki!
+
 # SensorStorm library for Apache Storm platform
 
 ## Introduction
