@@ -2,7 +2,7 @@
 # SensorStorm library for Apache Storm platform
 
 ## Introduction
-SensorStorm aims to create a library on top of Apache Storm infrastructure for facilitating the process of creating the topologies for sensor data and their management. 
+SensorStorm aims to create a library on top of Apache Storm infrastructure for facilitating the process of deploying the topologies for sensor data and their management. 
 
 ### About TNO Storm Community
 TNO is a Dutch institution that connects people and knowledge...
