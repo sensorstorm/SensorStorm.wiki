@@ -30,6 +30,8 @@ Assuming that there could be more than one bolt instance for every type of bolt,
 
 ![Figure 3. Parallelism of Particles processing](Parallel_particles_processing.png)
 Figure 3. Parallelism of Particles processing: Meta Particles are always broadcast to every type of bolt and to every instance of bolt.
+
+Every spout which has received the Meta Particle, broadcasts it to every known bolt instance. Every bolt that receives the Meta particle, propagates it by broadcast to all bolt instances at the next step. The process repeats itself until the Meta Particle reaches the end of topology (Fig.3). 
 ##Synchronization buffer
 - apply ordering
 -use time window (now const)
