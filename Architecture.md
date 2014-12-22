@@ -33,7 +33,7 @@ Figure 3. Parallelism of Particles processing: Metaparticles are always broadcas
 
 Every spout which has received the Metaparticle, broadcasts it to every known bolt instance. Every bolt that receives the Metaparticle, propagates it by broadcast to all bolt instances at the next step. The process repeats itself until the Metaparticle reaches the end of topology (Fig.3).
 
-More details about the currently available Metaparticles could be found at  
+More details about the currently available Metaparticles could be found on  [Metaparticles](https://github.com/sensorstorm/SensorStorm/wiki/MetaParticles) page.
 
 ##Synchronization buffer
 In a case of receiving many data streams from multiple spouts/bolts at the same time by one bolt instance, some issues may arise that should be dealt with before the streams follow the bolt processing logic.
