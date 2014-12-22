@@ -1,4 +1,4 @@
-[MetaParticles](https://github.com/sensorstorm/SensorStorm/wiki/MetaParticles)#Concept of Particles
+#Concept of Particles
 
 Apache Storm works with tuples every one of which is a data item to be processed. The tuples coming from Storm Spout follow the materialized topology of user by being processed bolt by bolt in their turn (see Figure 1).
 
