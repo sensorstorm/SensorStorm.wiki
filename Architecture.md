@@ -2,7 +2,7 @@
 
 Apache Storm works with tuples every one of which is a data item to be processed. The tuples coming from Storm Spout follow the materialized topology of user by being processed bolt by bolt in their turn (see Figure 1).
 
-![Figure 1. Basic Apache Storm user topology](Storm_architecture.png)
+![[Figure 1. Basic Apache Storm user topology]](Storm_architecture.png)
 
 The Particles (that is how we name our primitives) represent a special type of tuple. 
 The features of Particle are:
