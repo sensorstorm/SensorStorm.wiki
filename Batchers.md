@@ -1,3 +1,2 @@
 #Batchers
-
-time window based (from config?)
+The batchers are  based on time window.
