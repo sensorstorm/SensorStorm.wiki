@@ -16,4 +16,4 @@ The Operation is repeated for every coming to the bolt Particle.
 For some algorithms (for example, some grouping algorithms, etc.) it is important that the operation deals with the number of Particles altogether.
 The operation which should be performed on batch of Particles is called ParticleBatchOperation.
  
-The operation waits until the required number of Particles arrives, and after that calls the function to be performed on the whole batch of Particles.
+The operation waits until the Batcher sends the required number of Particles together in one batch, and after that calls the function to be performed on the whole batch of Particles.
