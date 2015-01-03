@@ -7,8 +7,10 @@ Every Apache Storm tuple is converted into Particle which contains data value an
 There are 2 types of operations that are supported by the proposed library: SingleParticleOperation and ParticleBatchOperation.
 
 ##SingleParticleOperation
-The 
-operation on one Particle
+The operation on one Particle is called SingleParticleOperation. When Particle comes to bolt, the Single operation is performed on that Particle, after which the resulting Particle can be transferred further following the topology. 
+
+The Operation is repeated for every coming to the bolt Particle.
+
 
 ##ParticleBatchOperation
 operation on batch of Particles
