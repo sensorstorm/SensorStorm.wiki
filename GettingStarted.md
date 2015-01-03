@@ -21,6 +21,7 @@ There are 3 repositories in SensorStorm library:
 
 It would go through the build process, run the available tests and create jar with all dependencies in target folder.
 After that step SensorStorm is ready to use.
+
 4. To check whether it works correctly is possible by starting the examples-sensor-storm Main.class
 To be able to do that:
  - run command Run->Maven install sensorstorm-examples (the result should be: build successful);
