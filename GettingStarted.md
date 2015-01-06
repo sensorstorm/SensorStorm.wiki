@@ -29,7 +29,9 @@ To be able to do that:
 It should start two examples one be one, so you can see in the logging console first starting zookeeper cluster, then storm infrastructure preparation, and after the execution of tests.
 
 In the Console as you run the examples, it should be output like that for the first example:
-61507 [Thread-16-printspeed] INFO  nl.tno.sensorstorm.timer.TimerParticleHandler - TimerParticleHandler initiated for operation nl.tno.sensorstorm.example.PrintParticleSpeedOperation
+```
+61507 [Thread-16-printspeed] INFO  nl.tno.sensorstorm.timer.TimerParticleHandler - 
+TimerParticleHandler initiated for operation nl.tno.sensorstorm.example.PrintParticleSpeedOperation
 Particle (nl.tno.sensorstorm.example.SensorParticle) routed to bolts [[4]]
 Particle (nl.tno.sensorstorm.timer.TimerTickParticle) routed to bolts [[4, 5]]
 Particle (nl.tno.sensorstorm.example.SensorParticle) routed to bolts [[4]]
@@ -151,6 +153,7 @@ Received Particle: SensorParticle [sensorId=sensor_1, mesaurement=-0.4, timestam
   selected bolt 2 based on field sensorId(sensor_1)
 Particle (nl.tno.sensorstorm.example.SensorParticle) routed to bolts [[2]]
 etc... 
+```
 
 The available simple examples in details can be found further in "Simple examples of library use section".
 
