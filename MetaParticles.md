@@ -6,3 +6,6 @@ At this moment there are 2 types implemented: Timer MetaParticle and GracefulShu
 Timer MetaParticle is the particle that can set the timer 
 
 ###GracefulShutdown MetaParticle
+//TODO: concept
+
+At this moment is it in progress of implementation.
