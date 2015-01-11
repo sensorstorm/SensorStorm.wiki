@@ -8,6 +8,7 @@ How is Fetcher implemented and the functionality of Spout and Fetcher one can se
 
 ![Figure 1. Spout and Fetcher: Class view](SensorStormSpout.png)
 
+Figure 1. Spout and Fetcher: Class view
 
 
 //TODO: Interface code set
