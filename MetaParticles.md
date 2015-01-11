@@ -12,7 +12,9 @@ It contains the timer which every bolt can use for every operation on data. For 
 
 Figure1. Timer MetaParticle
 
+Timer MetaParticle contains the timer which the TimerMetaParticleHandler uses in executing of every operation on coming data. By using TimeControllerInterface handler first registers the needed type of operation to use this exact timer in its execution, and after that these operations use the timer in question.
+
 ###GracefulShutdown MetaParticle
-//TODO: concept
+
 
 At this moment is it in progress of implementation.
