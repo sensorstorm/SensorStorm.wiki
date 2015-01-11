@@ -19,7 +19,9 @@ We distinguish 2(two) different types of Particles: Data Particle and Meta Parti
 Figure 2. Data and Meta Particles
 
 The inheritance structure of the Particles and the content of every type of them one can see at Figure 3.
+
 ![Figure 3. Data and Meta Particles: Class view](Particles.png)
+
 Figure 3. Data and Meta Particles: Class view
 
 ##Data Particles
