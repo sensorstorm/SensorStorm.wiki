@@ -6,6 +6,12 @@ Apache Storm works with tuples every one of which is a data item to be processed
 
 Figure 1.Basic Apache Storm user topology
 
+Every SensorStorm bolt contains the OperationManager which is responsible for dealing with the Particles (specific tuples). It contains as well a Batcher, a synchronization buffer, and MetadataParticleHandler (see Fugure 2) which are described further in sections.
+
+![Figure 2. Architecture of SensorStorm Bolt](SensorStormBolt.png)
+
+Figure 2.Architecture of SensorStorm Bolt
+
 The Particles (that is how we name our primitives) represent a special type of tuple. 
 The features of Particle are:
 - Every Particle has a timestamp;
@@ -15,14 +21,14 @@ The Particles are matched to Apache Storm tuples automatically, therefore, there
 
 We distinguish 2(two) different types of Particles: Data Particle and Meta Particle (see Figure 2). They both are processed by Storm cluster, but in a different way.
 
-![Figure 2. Data and Meta Particles](Meta_data_particles.png)
-Figure 2. Data and Meta Particles
+![Figure 3. Data and Meta Particles](Meta_data_particles.png)
+Figure 3. Data and Meta Particles
 
 The inheritance structure of the Particles and the content of every type of them one can see at Figure 3.
 
-![Figure 3. Data and Meta Particles: Class view](Particles.png)
+![Figure 4. Data and Meta Particles: Class view](Particles.png)
 
-Figure 3. Data and Meta Particles: Class view
+Figure 4. Data and Meta Particles: Class view
 
 ##Data Particles
 Data Particles are the tuples having data. One can see them as typical Apache Storm data streams with the addition of timestamp to every item. They are processed within Storm cluster, following the topology that user started to deal with these data streams. 
